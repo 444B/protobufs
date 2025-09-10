@@ -1,0 +1,13 @@
+// sensor_data.proto
+syntax = "proto3"; // Specify proto3 syntax
+
+package mypackage; // optional: helps avoidn naming collision
+
+message SensorReading {
+  double temperature = 1;
+  double humidity = 2;
+  int64 timestamp = 3;
+  string sensor_id = 4;
+}
+
+// compile with "protoc --python_out=. sensor_data.proto"
